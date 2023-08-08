@@ -1,5 +1,35 @@
 Welcome to the porter wiki!
 
+# Template File Format
+This file should have the `.html` file extension.
+You should start from the current `index.html` file, and add _exactly one_ "ITEMS" on some new line, where the new items need to be placed.
+example:
+```html
+...
+            <div class="item">
+                <div class="bar clickable">
+                    ...
+                </div>
+                <div class="content">
+                    ...
+                </div>
+            </div>
+
+            ITEMS
+            
+            <div class="item">
+                <div class="bar">
+
+                </div>
+                <div class="content">
+                    <div class="scrollmenu" style="height: 90%">
+                    </div>
+                    <div class="porjecttext">
+                        <p></p>
+                    </div>
+...
+```
+
 # Declaration File Format
 This file should have the `.toml` file extension.
 
